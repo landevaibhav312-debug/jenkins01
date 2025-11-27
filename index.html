@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #222;
+    }
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #444;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?car') no-repeat center center/cover;
+      height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 2px 2px 4px #000;
+    }
+    .hero h1 {
+      font-size: 3em;
+    }
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+    .cards {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      margin: 20px;
+      padding: 20px;
+      width: 300px;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CarWorld</h1>
+    <p>Discover Your Dream Ride</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Models</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Drive Into the Future</h1>
+  </section>
+
+  <section class="section">
+    <h2>Featured Cars</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x250/?sports-car" alt="Sports Car">
+        <h3>Sports Car</h3>
+        <p>Experience speed and style with our latest sports models.</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x250/?suv" alt="SUV">
+        <h3>SUV</h3>
+        <p>Comfort and power for family adventures and off-road journeys.</p>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x250/?electric-car" alt="Electric Car">
+        <h3>Electric Car</h3>
+        <p>Eco-friendly innovation with cutting-edge technology.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CarWorld. All rights reserved.</p>
+  </footer>
+</body>
+</html>
